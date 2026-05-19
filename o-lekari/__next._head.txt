@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[69208,["/propozice-propozice-hayo-v2-next/_next/static/chunks/0wrthz_~v6pjv.js","/propozice-propozice-hayo-v2-next/_next/static/chunks/0tllzfh0a40ef.js"],"ViewportBoundary"]
+3:I[69208,["/propozice-propozice-hayo-v2-next/_next/static/chunks/0wrthz_~v6pjv.js","/propozice-propozice-hayo-v2-next/_next/static/chunks/0tllzfh0a40ef.js"],"MetadataBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","h",{"children":[null,["$","$L2",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L3",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"MUDr. Havrlant — Chirurgická a sportovně traumatologická ambulance · Ostrava"}],["$","meta","1",{"name":"description","content":"Artroskopické centrum Ostrava — sportovní traumatologie, miniinvazivní a estetická chirurgie. MUDr. Miroslav Havrlant. Ostrava-Hrabůvka + Vratimov."}]]}]}]}],null]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"NxXnxipaxmo4haSLK3-qM"}
